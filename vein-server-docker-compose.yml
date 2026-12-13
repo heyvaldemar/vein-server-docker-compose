@@ -11,7 +11,7 @@
 # on every start after it. A new image tag is a change to the scripts, not a
 # VEIN patch. VEIN patches arrive through scripts/refresh.sh.
 x-images:
-  vein-server: &vein-server-image ${VEIN_SERVER_IMAGE_TAG:-mbround18/vein-docker:${VEIN_SERVER_IMAGE_VERSION:-v0.0.4@sha256:a571282f29a237ab7185a5521315ef48111353220428701fed1e2a6093a5c116}}
+  vein-server: &vein-server-image ${VEIN_SERVER_IMAGE_TAG:-mbround18/vein-docker:${VEIN_SERVER_IMAGE_VERSION:-v0.0.5@sha256:d657294d8b27414e27a871b97dd3f1c023c869edf1b41c1d61085ca97a6b26ec}}
 
 services:
   vein-server:
